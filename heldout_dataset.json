@@ -1,0 +1,18 @@
+[
+    {
+        "message": "Can you tell me the attendance requirement?",
+        "expected_category": "Academic"
+    },
+    {
+        "message": "Where can I get my tuition receipt?",
+        "expected_category": "Fees"
+    },
+    {
+        "message": "The college website shows an error.",
+        "expected_category": "Technical"
+    },
+    {
+        "message": "I need help with chemistry lab equipment.",
+        "expected_category": "Laboratory"
+    }
+]

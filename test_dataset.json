@@ -1,0 +1,50 @@
+[
+    {
+        "message": "When is my internal examination?",
+        "expected_category": "Academic"
+    },
+    {
+        "message": "I need my exam timetable.",
+        "expected_category": "Academic"
+    },
+    {
+        "message": "How can I apply for a revaluation?",
+        "expected_category": "Academic"
+    },
+    {
+        "message": "How do I pay my semester fees?",
+        "expected_category": "Fees"
+    },
+    {
+        "message": "My fee payment is unsuccessful.",
+        "expected_category": "Fees"
+    },
+    {
+        "message": "I need my fee receipt.",
+        "expected_category": "Fees"
+    },
+    {
+        "message": "I cannot log in to the college website.",
+        "expected_category": "Technical"
+    },
+    {
+        "message": "My student portal is not opening.",
+        "expected_category": "Technical"
+    },
+    {
+        "message": "I forgot my college portal password.",
+        "expected_category": "Technical"
+    },
+    {
+        "message": "My laboratory computer is not working.",
+        "expected_category": "Laboratory"
+    },
+    {
+        "message": "I need access to the physics laboratory.",
+        "expected_category": "Laboratory"
+    },
+    {
+        "message": "The laboratory equipment is damaged.",
+        "expected_category": "Laboratory"
+    }
+]
